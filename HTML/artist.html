@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ARTigma - Street Art Tours & Artists</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
+      <div class="container-fluid px-4">
+        <a class="navbar-brand" href="./home.html" id="nav-home">ARTigma</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a href="./home.html" class="nav-link" id="nav-home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a href="./about.html" class="nav-link" id="nav-about"
+                >About Us</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="./reservepage.html" class="nav-link" id="nav-reserve"
+                >Reserve</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="./artist.html" class="nav-link active" id="nav-artists"
+                >Artists</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="./adminlogin.html" class="nav-link" id="nav-admin"
+                >Admin</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                href="./artistdashboard.html"
+                class="nav-link"
+                id="nav-artist-dashboard"
+                style="display: none"
+                >Artist Dashboard</a
+              >
+            </li>
+            <li class="nav-item">
+              <a
+                href="#"
+                class="nav-link"
+                id="nav-logout"
+                style="display: none; color: #ff6666"
+                >Logout</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Artists Gallery -->
+    <section
+      id="artist-gallery-page"
+      class="container my-5 hidden"
+      aria-label="Artist Gallery"
+    >
+      <h2 class="text-center text-uppercase fw-bold mb-4">
+        Meet Our Street ARTists
+      </h2>
+      <div class="row" id="artist-list"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer text-white pt-5">
+      <div class="container text-center" style="color: white">
+        <div class="row mb-4">
+          <div class="col-md-4">
+            <strong><i class="bi bi-telephone-fill"></i> Stay Connected</strong
+            ><br />
+            +48 123 456 789
+          </div>
+          <div class="col-md-4">
+            <strong><i class="bi bi-envelope-at"></i> Drop Us a Line</strong
+            ><br />
+            info@argitma.com
+          </div>
+          <div class="col-md-4">
+            <strong><i class="bi bi-easel2"></i> Street Stories</strong><br />
+            Every wall tells a story — what's yours?
+          </div>
+        </div>
+      </div>
+      <hr style="border: 1px solid #ff5e00; width: 80px; margin: 20px auto" />
+      <p class="mb-0" style="font-style: italic; color: #ff2600">
+        &copy; 2025 Just ARTigma — Built by artists, made for the streets.
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/upload.js"></script>
+    <script src="/js/main.js"></script>
+  </body>
+</html>

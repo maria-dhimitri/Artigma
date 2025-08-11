@@ -1,0 +1,371 @@
+:root {
+  --primary-color: #e03c31; 
+  --secondary-color: #1a1a1a; 
+  --accent-color: #f2f2f2; 
+  --highlight-color: #ffd700; 
+}
+
+body {
+  background: var(--secondary-color);
+  color: var(--accent-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+  
+#landing-artist-login {
+      min-height: 100vh;
+      background: var(--secondary-color);
+      color: var(--accent-color);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 2rem;
+}
+
+a, a:hover {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.navbar, footer {
+  background-color: var(--secondary-color);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  color: var(--primary-color);
+}
+
+.nav-link.active {
+  font-weight: 700;
+  color: var(--highlight-color) !important;
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #b83228;
+}
+
+.carousel-caption {
+  background: rgba(0,0,0,0.65);
+  border-radius: 10px;
+  padding: 1rem;
+  font-weight: 600;
+}
+
+.service-card, .artist-card {
+  background: #292929;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+  color: var(--accent-color);
+  box-shadow: 0 0 5px rgba(224, 60, 49, 0.5);
+}
+
+.service-card:hover, .artist-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px var(--primary-color);
+}
+
+.service-card img, .artist-card img {
+  border-radius: 10px;
+  max-height: 180px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.hidden {
+  display: none !important;
+}
+
+hr {
+  border-color: #444;
+}
+
+.category-img {
+  max-width: 280px;
+  height: 250px;
+  margin-bottom: 0.2rem;
+  border-radius: 20px;
+}
+
+.categories p {
+   font-size: 25px;
+   font-style: italic;
+   font-weight: 800;
+}
+
+.categories p:hover{
+  color: #b83228;
+}
+
+
+.hero-section h1 {
+  font-weight: 900;
+  font-size: 3rem;
+  letter-spacing: 3px;
+}
+
+.price-tag {
+  font-size: 2rem;
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+
+.blog-entry {
+  border-radius: 8px;
+}
+
+.bg-warning.text-dark {
+  background-color: #ffd700 !important;
+  color: #1a1a1a !important;
+}
+
+.overlay-text {
+  position: absolute;
+  top: 60%;
+  left: 25%;
+  transform: translateX(-30%);
+  color: #b83228;;
+  font-size: 1.8rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  text-align: center;
+  max-width: 90%;
+}
+
+.street-art-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+.grid-box {
+  padding: 2rem;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 250px;
+  text-align: center;
+}
+
+
+.blog {
+  background: #ff8500;
+  color: #000;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.blog-card {
+  flex: 1;
+  padding: 2rem 1rem;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  backdrop-filter: brightness(0.9);
+  background-image: url('/images/graffiti\ 4.avif');
+}
+.blog-card2 {
+  flex: 1;
+  padding: 2rem 1rem;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  backdrop-filter: brightness(0.9);
+  background-image: url('/images/graffiti\ 6.avif');
+}
+
+
+.blog-card h3 {
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.blog-card h1{
+  color: black; 
+  font-weight: 600;
+}
+.blog-card p {
+  font-size: 1rem;
+  margin: 0 auto;
+  max-width: 85%;
+  color: white;
+}
+
+.read-more {
+  margin: 25px;
+  padding: 12px 25px;
+  text-decoration: none;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 1rem;
+  align-self: center;
+  background: #000;
+  color: white;
+}
+
+
+.logo {
+  width: 80px;
+  margin-bottom: 1rem;
+}
+
+
+.blog-post {
+  margin-bottom: 1rem;
+}
+
+
+.newsletter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  font-size: 1.6rem;
+  padding: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+.newsletter .share-icons {
+  display: flex;
+  gap: 2rem; 
+  align-items: center;
+  padding-left: 10%;
+}
+
+.newsletter a:hover {
+  color: var(--highlight-color);
+}
+
+
+.video-wrapper {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+.video-wrapper iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+
+.event-image {
+  position: relative;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.event-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+}
+
+.event-img2 {
+  width: 85%;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+  transform: translateX(-20px); 
+  margin-left: 10%;
+}
+
+.event-overlay-text {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  max-width: 85%;
+  text-align: left;
+}
+
+
+.event-overlay-text h3 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.event-overlay-text p {
+  margin-top: 5px;
+  font-size: 1rem;
+}
+
+
+.event-title {
+  font-size: 2.5rem;
+  
+  color: white; 
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+  font-family: 'Impact', 'Arial Black', sans-serif;
+}
+
+
+footer {
+  padding: 1.5rem 0;
+  text-align: center;
+  color: white;
+}
+
+footer a {
+  margin: 0 15px;
+  font-size: 1.6rem;
+  transition: color 0.3s ease;
+}
+
+footer hr{
+  border: 1px solid #ff5e00;
+   width: 80px;
+    margin: 20px auto;
+}
+
+footer a:hover {
+  color: var(--highlight-color);
+}
+
+footer p{
+  font-style: italic; 
+  color: #ff2600;
+}

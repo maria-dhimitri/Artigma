@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ARTigma - Street Art Tours & Artists</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow-sm">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand" href="./home.html" id="nav-home">ARTigma</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a href="./home.html" class="nav-link " id="nav-home">Home</a></li>
+          <li class="nav-item"><a href="./about.html" class="nav-link" id="nav-about">About Us</a></li>
+          <li class="nav-item"><a href="./reservepage.html" class="nav-link" id="nav-reserve">Reserve</a></li>
+          <li class="nav-item"><a href="./artist.html" class="nav-link" id="nav-artists">Artists</a></li>
+          <li class="nav-item"><a href="./..adminlogin.html" class="nav-link" id="nav-admin">Admin</a></li>
+          <li class="nav-item"><a href="./artistdashboard.html" class="nav-link active" id="nav-artist-dashboard">Artist
+              Dashboard</a></li>
+          <li class="nav-item"><a href="#" class="nav-link" id="nav-logout"
+              style="display:none; color:#ff6666;">Logout</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Artist Dashboard -->
+  <section id="artist-dashboard" class="container my-5 hidden" style="max-width:600px;">
+    <h3 class="text-uppercase fw-bold mb-4 text-center">Artist Dashboard</h3>
+    <form id="add-artist-form" novalidate>
+      <div class="mb-3">
+        <label for="artistName" class="form-label">Artist Name</label>
+        <input type="text" id="artistName" class="form-control" required />
+        <div class="invalid-feedback">Please enter your name.</div>
+      </div>
+      <div class="mb-3">
+        <label for="artistBio" class="form-label">Short Bio</label>
+        <textarea id="artistBio" class="form-control" rows="3" required></textarea>
+        <div class="invalid-feedback">Please enter a short bio.</div>
+      </div>
+      <div class="mb-3"> 
+        <label for="artistImage" class="form-label">Artwork Image URL</label>
+        <input type="url" id="artistImage" class="form-control" placeholder="https://example.com/artwork.jpg"
+          required />
+        <div class="invalid-feedback">Please enter a valid image URL.</div>
+      </div>
+      <button type="submit" class="btn btn-primary w-100">Save Profile</button>
+    </form>
+    <div id="artist-message" class="mt-3 text-center" role="alert" aria-live="polite"></div>
+  </section>
+
+  <!-- Admin Dashboard -->
+  <section id="admin-dashboard" class="container my-5 hidden" style="max-width:900px;">
+    <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap">
+      <h3 class="text-uppercase fw-bold">Admin Dashboard</h3>
+    </div>
+
+    <!-- Add Service Form / Admin dashboard-->
+    <form id="add-service-form" class="mb-5" novalidate>
+      <h5 class="mb-3">Add New Tour Service</h5>
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label for="serviceName" class="form-label">Tour Name</label>
+          <input type="text" id="serviceName" class="form-control" required />
+          <div class="invalid-feedback">Enter tour name.</div>
+        </div>
+        <div class="col-md-6">
+          <label for="servicePrice" class="form-label">Price (USD)</label>
+          <input type="number" min="1" id="servicePrice" class="form-control" required />
+          <div class="invalid-feedback">Enter price above 0.</div>
+        </div>
+      </div>
+      <div class="mb-3 mt-3">
+        <label for="serviceImage" class="form-label">Image URL</label>
+        <input type="url" id="serviceImage" class="form-control" placeholder="https://example.com/image.jpg" required />
+        <div class="invalid-feedback">Enter valid image URL.</div>
+      </div>
+      <div class="mb-3">
+        <label for="serviceDescription" class="form-label">Description</label>
+        <textarea id="serviceDescription" class="form-control" rows="3" required></textarea>
+        <div class="invalid-feedback">Enter description.</div>
+      </div>
+      <button type="submit" class="btn btn-primary">Add Tour</button>
+    </form>
+
+    <!-- Services Table -->
+    <h5 class="mb-3">Current Tour Services</h5>
+    <table class="table table-dark table-striped" aria-label="Tour services table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Price (USD)</th>
+          <th>Description</th>
+          <th>Image</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody id="services-table-body"></tbody>
+    </table>
+
+    <!-- Reservations Table -->
+    <h5 class="mb-3 mt-5">Guest Reservations</h5>
+    <table class="table table-dark table-striped" aria-label="Reservations table">
+      <thead>
+        <tr>
+          <th>Guest Name</th>
+          <th>Email</th>
+          <th>Tour</th>
+          <th>Date</th>
+        </tr>
+      </thead>
+      <tbody id="reservations-table-body"></tbody>
+    </table>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer text-white pt-5">
+    <div class="container text-center" style="color: white">
+      <div class="row mb-4">
+        <div class="col-md-4">
+          <strong><i class="bi bi-telephone-fill"></i> Stay Connected</strong><br>
+          +48 123 456 789
+        </div>
+        <div class="col-md-4">
+          <strong><i class="bi bi-envelope-at"></i> Drop Us a Line</strong><br>
+          info@argitma.com
+        </div>
+        <div class="col-md-4">
+          <strong><i class="bi bi-easel2"></i> Street Stories</strong><br>
+          Every wall tells a story — what's yours?
+        </div>
+      </div>
+    </div>
+    <hr style="border: 1px solid #ff5e00; width: 80px; margin: 20px auto;">
+    <p class="mb-0" style="font-style: italic; color: #ff2600;">
+      &copy; 2025 Just ARTigma — Built by artists, made for the streets.
+    </p>
+    </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/upload.js"></script>
+  <script src="/js/main.js"></script>
+
+</body>
+
+</html>
